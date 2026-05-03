@@ -1,0 +1,278 @@
+AWSTATS DATA FILE 8.0 (build 20240604)
+# If you remove this file, all statistics for date 202604 will be lost/reset.
+# Last config file used to build this data file was /home/p011ir/tmp/awstats/awstats.shop011.ir.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2076                
+POS_TIME 2742                
+POS_VISITOR 6001                
+POS_DAY 6386                
+POS_DOMAIN 3255                
+POS_LOGIN 3502                
+POS_ROBOT 3657                
+POS_WORMS 3789                
+POS_EMAILSENDER 3920                
+POS_EMAILRECEIVER 4063                
+POS_SESSION 6537                
+POS_FILESIZE 7120                
+POS_REQUESTTIME 7239                
+POS_SIDER 6713                
+POS_FILETYPES 4198                
+POS_DOWNLOADS 4373                
+POS_OS 4421                
+POS_BROWSER 4536                
+POS_SCREENSIZE 4694                
+POS_UNKNOWNREFERER 4768                
+POS_UNKNOWNREFERERBROWSER 4855                
+POS_ORIGIN 4937                
+POS_SEREFERRALS 5070                
+POS_PAGEREFS 5214                
+POS_SEARCHWORDS 5384                
+POS_KEYWORDS 5536                
+POS_MISC 2406                
+POS_ERRORS 5595                
+POS_CLUSTER 3358                
+POS_SIDER_404 5692                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20260427100114 51 12779 13917118242734
+FirstTime 0
+LastTime 20260427100055
+LastUpdate 20260427105711 51 0 51 0 0
+TotalVisits 6                   
+TotalUnique 6                   
+MonthHostsKnown 0                   
+MonthHostsUnknown 6                   
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+AddToFavourites 0 5 0
+JavaEnabled 0 0 0
+QuickTimeSupport 0 0 0
+DirectorSupport 0 0 0
+JavascriptDisabled 0 0 0
+RealPlayerSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+FlashSupport 0 0 0
+TotalMisc 0 0 0
+PDFSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 0 0 0 0 0 0
+1 0 0 0 0 0 0
+2 0 0 0 0 0 0
+3 0 0 0 0 0 0
+4 0 0 0 0 0 0
+5 0 0 0 0 0 0
+6 0 0 0 0 0 0
+7 0 0 0 0 0 0
+8 0 0 0 0 0 0
+9 4 26 10989567 0 1 0
+10 19 74 28635092 6 7 3330
+11 0 0 0 0 0 0
+12 0 0 0 0 0 0
+13 0 0 0 0 0 0
+14 0 0 0 0 2 0
+15 2 2 10871 0 0 0
+16 5 9 448853 0 1 0
+17 1 1 5455 0 0 0
+18 0 0 0 0 0 0
+19 0 0 0 0 0 0
+20 0 0 0 0 0 0
+21 0 0 0 0 0 0
+22 0 0 0 0 0 0
+23 1 1 18178 0 0 0
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 2
+dk 18 52 17810722
+ir 14 61 22297294
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 6
+html 11 90585 0 0
+woff2 9 458496 0 0
+png 70 38686024 0 0
+css 3 37236 0 0
+js 8 735208 0 0
+Unknown 12 100467 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 4
+android10 86 26
+linux 2 2
+win10 23 2
+macosx11 2 2
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 5
+firefox121.0 22 1
+chrome94.0.4606.61 1 1
+chrome145.0.0.0 62 24
+chrome53.0.2785.143 2 2
+chrome136.0.0.0 26 4
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 0
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 9 9
+From1 0 0
+From2 0 0
+From3 1 1
+From4 22 103
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 1
+https://enamad.ir 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 2
+302 5 994
+500 1 2336
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 0
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 6
+82.180.221.229 18 52 17810722 20260426104339
+188.229.32.106 6 10 454308 20260423171454
+5.53.34.20 4 26 10989567 20260427092134 20260427092133 /fonts/vazirmatn/Vazirmatn-Bold.woff2
+212.16.67.5 2 2 10871 20260423151644
+185.8.175.158 1 1 18178 20260424230225
+5.160.29.7 1 22 10824370 20260427100055 20260427100055 /
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 4
+20260423 8 12 465179 2
+20260424 1 1 18178 1
+20260426 18 52 17810722 1
+20260427 5 48 21813937 2
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 4
+2mn-5mn 1
+30s-2mn 1
+30mn-1h 1
+0s-30s 1
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 12
+/ 11 90585 5 3
+/orders/4 3 29576 0 1
+/fonts/vazirmatn/Vazirmatn-Bold.woff2 3 153060 1 0
+/fonts/vazirmatn/Vazirmatn-Regular.woff2 3 152052 0 0
+/fonts/vazirmatn/Vazirmatn-Medium.woff2 3 153384 0 0
+/products 2 21816 0 0
+/profile 2 15828 0 0
+/orders/create 1 14622 0 0
+/send-otp 1 84 0 0
+/orders 1 7054 0 0
+/products/16 1 8278 0 0
+/login 1 3209 0 0
+END_SIDER
+
+# Payload Range - Payload Frequency
+BEGIN_FILESIZE 5
+100-500 5
+0-44 5
+2K-5K 2
+5K+ 111
+44-100 1
+END_FILESIZE
+
+# Request Time Range - Request Time Frequency
+BEGIN_REQUESTTIME 0
+END_REQUESTTIME

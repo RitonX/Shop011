@@ -1,0 +1,84 @@
+Return-Path: <noreply@eNamad.ir>
+Delivered-To: info@shop011.ir
+Received: from s410.bitcommand.com
+	by s410.bitcommand.com with LMTP
+	id 5AN0HVA+6mmuUyUAZFRizQ
+	(envelope-from <noreply@eNamad.ir>)
+	for <info@shop011.ir>; Thu, 23 Apr 2026 15:44:16 +0000
+Return-path: <noreply@eNamad.ir>
+Envelope-to: info@shop011.ir
+Delivery-date: Thu, 23 Apr 2026 15:44:16 +0000
+Received: from [185.88.153.210] (port=57741 helo=mail.enamad.ir)
+	by s410.bitcommand.com with esmtp (Exim 4.99.1)
+	(envelope-from <noreply@eNamad.ir>)
+	id 1wFwDc-0000000AFr6-1qs8
+	for info@shop011.ir;
+	Thu, 23 Apr 2026 15:44:16 +0000
+DKIM-Signature: v=1; a=rsa-sha256; d=enamad.ir; s=8D73A9C4FF7BEB1;
+	c=relaxed/relaxed; t=1776959025; h=from:to:message-id:subject:mime-version;
+	bh=5x3tXxzd8T1bcl3B24H60WaQOQduZ6taDY+8UWvFS68=;
+	b=MolfLMmSo/msxcUM+tdSsajqxeAnoEMpMRi3CaRPNDr9BIZeLrB9yfZ2wYvqPoWgeMAAycf8Wk7
+	goOA11Kr4ZnPeRpgPP+HGCCJvhaasgfWcv6WLRgQbmTZTKWKz5IYn2rSJdafsFyevQhh9ztX05ERy
+	ReA8al1XrWaki3ySqUkRVF7ICQbgfevknuSUppGQAZeWDFTH3IOLVZlWTCTxJP3oZn3qP/EuyhyUP
+	RYG4IXe4fq+vI6zYKDArVJxb9SXnhQf8ZTadRBddXTM5Iibv7IGYaJYp/jjsc3EkLrs2R7UOZcNAH
+	KuTjCh+V8NHPaycMGGaA/0dw0VcXzu+XUrfQ==
+Received: from app1 (UnknownHost [212.16.67.5]) by mail.enamad.ir with SMTP;
+	Thu, 23 Apr 2026 18:14:34 +0330
+From: NoReply@eNamad.ir
+To: info@shop011.ir
+Message-ID: <219557160.2603.1776955452836.JavaMail.tomapp@app1>
+Subject: =?utf-8?b?2YXYsdqp2LIg2KrZiNiz2LnZhyDYqtis2KfYsdiq?=
+ =?utf-8?b?INin2YTaqdiq2LHZiNmG24zaqSDYqtin24zbjNiv24zZhyDYr9in2YXZhtmH?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed; 
+	boundary="----=_Part_2602_1355965597.1776955452836"
+X-Spam-Status: No, score=4.0
+X-Spam-Score: 40
+X-Spam-Bar: ++++
+X-Ham-Report: Spam detection software, running on the system "s410.bitcommand.com",
+ has NOT identified this incoming email as spam.  The original
+ message has been attached to this so you can view it or label
+ similar future email.  If you have any questions, see
+ root\@localhost for details.
+ Content preview:  ____ _____ _____ _________ .____
+    __ ___ __ __ ____ ______ ___ ____ ______
+   ____ ______ 4282839 
+ Content analysis details:   (4.0 points, 5.0 required)
+  pts rule name              description
+ ---- ---------------------- --------------------------------------------------
+  1.4 MISSING_DATE           Missing Date: header
+  0.0 T_SPF_HELO_TEMPERROR   SPF: test of HELO record failed (temperror)
+  0.0 T_SPF_TEMPERROR        SPF: test of record failed (temperror)
+  0.1 DKIM_SIGNED            Message has a DKIM or DK signature, not necessarily valid
+ -0.1 DKIM_VALID_EF          Message has a valid DKIM or DK signature from
+                             envelope-from domain
+ -0.1 DKIM_VALID             Message has at least one valid DKIM or DK signature
+ -0.1 DKIM_VALID_AU          Message has a valid DKIM or DK signature from author's
+                             domain
+  0.0 HTML_MESSAGE           BODY: HTML included in message
+  0.1 MIME_HTML_ONLY         BODY: Message only has text/html MIME parts
+  2.0 RDNS_NONE              Delivered to internal network by a host with no rDNS
+  0.6 HTML_MIME_NO_HTML_TAG  HTML-only message, but there is no HTML tag
+X-Spam-Flag: NO
+
+------=_Part_2602_1355965597.1776955452836
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<center> <div align=3D"center" bgcolor=3D"#ffffff" style=3D"margin: 5;paddi=
+ng: 24px; font-family:tahoma; font-size: 16px; line-height: 24px;border-top=
+: 3px solid #d4dadf;max-width: 600px;box-shadow: rgba(234, 141, 73, 0.7) 0p=
+x 20px 30px -10px;"> <h1 style=3D"color: rgb(30, 30, 162); margin: 0; font-=
+size: 26px; font-weight: 600; letter-spacing: -1px; line-height: 48px;">=D9=
+=85=D8=B1=DA=A9=D8=B2 =D8=AA=D9=88=D8=B3=D8=B9=D9=87 =D8=AA=D8=AC=D8=A7=D8=
+=B1=D8=AA =D8=A7=D9=84=DA=A9=D8=AA=D8=B1=D9=88=D9=86=DB=8C=DA=A9</h1> <p st=
+yle=3D"color: rgb(15, 15, 15);font-size: 16px; font-weight: 700; margin: 15=
+;">.=D9=84=D8=B7=D9=81=D8=A7 =DA=A9=D8=AF =D8=B2=DB=8C=D8=B1 =D8=B1=D8=A7 =
+=D8=AF=D8=B1 =D9=82=D8=B3=D9=85=D8=AA =D8=AF=D8=B3=D8=AA=D8=B1=D8=B3=DB=8C =
+=D9=81=D9=86=DB=8C =D8=B3=D8=A7=DB=8C=D8=AA =D8=A7=DB=8C=D9=86=D9=85=D8=A7=
+=D8=AF =D9=88=D8=A7=D8=B1=D8=AF =D9=86=D9=85=D8=A7=DB=8C=DB=8C=D8=AF</p> <h=
+1 style=3D"color: rgb(227, 84, 14); margin: 0; font-size: 42px; font-weight=
+: 800; letter-spacing: -1px; line-height: 48px;">4282839</h1> </div></cente=
+r>
+------=_Part_2602_1355965597.1776955452836--
+
